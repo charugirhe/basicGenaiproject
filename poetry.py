@@ -3,7 +3,7 @@ import pandas as pd
 import time
 from google import genai
 
-def cook_food(prompt):
+def generate_poetry(prompt):
     if prompt:
         msg = st.toast("Thinking...")
         time.sleep(2)
@@ -26,4 +26,4 @@ if __name__=="__main__":
     # title 
     st.title("Poetry Generator")
     prompt = st.chat_input("What's the theme of your poem?")
-    cook_food(prompt)
+    generate_poetry(prompt)
